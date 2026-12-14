@@ -1,5 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Source+Serif+4:wght@400;500;600;700&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -8,17 +7,16 @@
   --breakpoint-lg: 55rem;
 }
 
-/* webild:theme-ai */
 :root {
-  --primary-cta: #5a6b38;
-  --primary-cta-text: #f5f1e8;
-  --secondary-cta: #a3b18a;
-  --secondary-cta-text: #1e2317;
-  --background-accent: #b5c298;
+  --primary-cta: #E8751A;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #3B2314;
+  --secondary-cta-text: #FFF8EF;
+  --background-accent: #FED7AA;
 
-  --background: #f5f1e8;
-  --foreground: #24281f;
-  --card: #e9e3d5;
+  --background: #FFF8EF;
+  --foreground: #3B2314;
+  --card: #FFF3E0;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,55 +24,55 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #e9e3d5;
-  --muted-foreground: #525b44;
+  --muted: color-mix(in srgb, #3B2314 8%, #FFF8EF);
+  --muted-foreground: #6B4E3D;
   --accent: var(--background-accent);
-  --accent-foreground: #1e2317;
-  --deep: #323c22;
-  --deep-foreground: #f5f1e8;
+  --accent-foreground: #3B2314;
+  --deep: #2B170B;
+  --deep-foreground: #FFF8EF;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #cfc7b4;
-  --input: #c7bfab;
+  --border: #F5D6B3;
+  --input: #EAD0B3;
   --ring: var(--primary-cta);
+  --radius: 1.75rem;
 
-  --font-heading: "Cormorant Garamond", "Bodoni 72", Didot, Georgia, serif;
-  --font-body: "Source Serif 4", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-script: "Pinyon Script", "Snell Roundhand", cursive;
-  --heading-weight: 400;
+  --font-heading: "Poppins", "Noto Sans Devanagari", sans-serif;
+  --font-body: "Poppins", "Noto Sans Devanagari", sans-serif;
+  --font-label: "Poppins", "Noto Sans Devanagari", sans-serif;
+  --font-script: "Poppins", "Noto Sans Devanagari", sans-serif;
+
+  --heading-weight: 700;
   --heading-tracking: -0.02em;
-  --heading-leading: 0.88;
-  --text-display: clamp(3.75rem, 1.2rem + 10.6vw, 11rem);
-  --text-h1: clamp(3rem, 1rem + 7.2vw, 7.5rem);
-  --text-h2: clamp(1.875rem, 1.3rem + 2.6vw, 3.5rem);
-  --text-h3: clamp(1.375rem, 1.1rem + 1vw, 2rem);
-  --text-body-lg: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem);
+  --heading-leading: 1.15;
+  --text-display: clamp(3.5rem, 1rem + 8vw, 7rem);
+  --text-h1: clamp(2.5rem, 1.2rem + 4vw, 5rem);
+  --text-h2: clamp(1.875rem, 1.3rem + 2vw, 3.25rem);
+  --text-h3: clamp(1.25rem, 1.08rem + 0.8vw, 2rem);
+  --text-body-lg: clamp(1rem, 0.95rem + 0.3vw, 1.25rem);
   --text-body: 1rem;
   --text-small: 0.875rem;
-  --text-label: 0.75rem;
-  --label-tracking: 0.2em;
-  --label-case: uppercase;
+  --text-label: 0.875rem;
+  --label-tracking: 0.02em;
+  --label-case: none;
 
-  --gutter: clamp(1rem, 0.25rem + 3.2vw, 3rem);
-  --max-w: 1280px;
+  --gutter: 1.5rem;
+  --max-w: 1104px;
   --container: min(100% - 2 * var(--gutter), var(--max-w));
-  --section-space: clamp(5rem, 3.6rem + 5.6vw, 9rem);
-  --gap: clamp(1rem, 0.85rem + 0.6vw, 1.5rem);
+  --section-space: clamp(4rem, 3rem + 5vw, 6.5rem);
+  --gap: clamp(0.75rem, 0.65rem + 0.5vw, 1.25rem);
   --grid-columns: 12;
 
-  --radius: 0rem;
-  --radius-card: 0rem;
-  --radius-button: 999px;
-  --radius-image: 0rem;
+  --radius-card: 1.75rem;
+  --radius-button: 1.75rem;
+  --radius-image: 1.75rem;
 
-  --ease-out: cubic-bezier(0.25, 1, 0.5, 1);
-  --ease-in-out: cubic-bezier(0.75, 0, 0.25, 1);
-  --dur-fast: 0.4s;
-  --dur-base: 0.8s;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.7, 0, 0.3, 1);
+  --dur-fast: 0.3s;
+  --dur-base: 0.7s;
   --dur-slow: 1.2s;
-  --reveal-distance: 2rem;
-
+  --reveal-distance: 1.5rem;
 }
 
 @theme inline {
@@ -101,101 +99,112 @@
   --color-ring: var(--ring);
 
   --font-sans: var(--font-body);
-  --font-mono: var(--font-label);
   --font-serif: var(--font-heading);
-  --font-script: var(--font-script);
+  --font-mono: monospace;
 
-  --radius-sm: var(--radius);
-  --radius-md: var(--radius);
+  --radius: var(--radius);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
-  --radius-xl: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
 }
 
 @layer base {
   * {
     border-color: var(--color-border);
-    outline-color: color-mix(in srgb, var(--color-ring) 30%, transparent);
+    outline-color: color-mix(in srgb, var(--color-ring) 50%, transparent);
   }
+}
 
-  ::selection {
-    background: var(--deep);
-    color: var(--deep-foreground);
-  }
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(232, 117, 26, 0.4) transparent;
+}
 
-  body {
-    margin: 0;
-    background-color: var(--background);
-    color: var(--foreground);
-    font-family: "Source Serif 4", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    font-weight: 400;
-    font-stretch: 112%;
-    letter-spacing: 0;
-    min-height: 100vh;
-  }
+html {
+  scroll-behavior: smooth;
+  overscroll-behavior: none;
+}
 
-  h1, h2, h3, h4, h5, h6 {
-    font-family: "Cormorant Garamond", "Bodoni 72", Didot, Georgia, serif;
-    font-weight: var(--heading-weight);
-    font-stretch: 100%;
-    letter-spacing: var(--heading-tracking);
-    line-height: var(--heading-leading);
-    text-transform: uppercase;
-  }
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  position: relative;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: var(--heading-weight);
+  letter-spacing: var(--heading-tracking);
+  line-height: var(--heading-leading);
+}
+
+.card,
+.kit-card {
+  backdrop-filter: blur(12px);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--color-card) 92%, transparent), color-mix(in srgb, var(--color-card) 75%, transparent));
+  box-shadow: 0 4px 20px -2px rgba(59, 35, 20, 0.05), 0 1px 3px 0 rgba(59, 35, 20, 0.03);
+  border: 1px solid var(--border);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--primary-foreground);
+  box-shadow: color-mix(in srgb, var(--color-background) 20%, transparent) 0px 3px 1px 0px inset, rgba(232, 117, 26, 0.25) 0px 6px 16px -2px;
+}
+
+.btn-secondary {
+  backdrop-filter: blur(8px);
+  background: var(--color-secondary);
+  color: var(--secondary-foreground);
+  box-shadow: 0 4px 14px 0 rgba(59, 35, 20, 0.15);
+  border: 1px solid var(--color-secondary);
+}
+
+.btn-primary,
+.btn-secondary,
+button.card {
+  min-height: 3.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+button.btn-primary,
+button.btn-secondary,
+button.card {
+  padding-left: 1.75rem;
+  padding-right: 1.75rem;
 }
 
 @layer components {
   .btn-primary,
   .btn-secondary {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    min-height: 2.75rem;
-    padding: 0.5rem 1.75rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
     border-radius: var(--radius-button);
-    border: 1px solid currentColor;
-    background: transparent;
-    color: var(--foreground);
-    font-family: var(--font-label);
-    font-stretch: 125%;
-    font-size: var(--text-label);
-    font-weight: 600;
+    font-family: var(--font-body);
     line-height: 1.2;
-    letter-spacing: 0.14em;
-    text-align: center;
-    text-transform: var(--label-case);
     white-space: nowrap;
     cursor: pointer;
-    transition: color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
-  }
-
-  .btn-primary::before,
-  .btn-secondary::before {
-    content: "";
-    position: absolute;
-    inset: -1px;
-    z-index: -1;
-    background: var(--primary);
-    clip-path: inset(100% 0 0 0 round 50% 50% 0 0);
-    transition: clip-path var(--dur-base) var(--ease-in-out);
-  }
-
-  .btn-primary:hover::before,
-  .btn-secondary:hover::before,
-  .btn-primary:focus-visible::before,
-  .btn-secondary:focus-visible::before {
-    clip-path: inset(0 0 0 0 round 0);
+    transition: all var(--dur-fast) var(--ease-out);
   }
 
   .btn-primary:hover,
-  .btn-primary:focus-visible,
-  .btn-secondary:hover,
-  .btn-secondary:focus-visible {
-    color: var(--primary-foreground);
-    border-color: var(--primary);
+  .btn-secondary:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
   }
 
   .btn-label {
@@ -204,123 +213,37 @@
     margin: 0;
   }
 
-  .btn-primary {
-    background: var(--primary);
-    border-color: var(--primary);
-    color: var(--primary-foreground);
-  }
-
-  .btn-primary::before {
-    background: var(--foreground);
-  }
-
-  .btn-primary:hover,
-  .btn-primary:focus-visible {
-    border-color: var(--foreground);
-    color: var(--background);
-  }
-
-  .btn-secondary {
-    color: inherit;
-    border-color: color-mix(in srgb, currentColor 45%, transparent);
-  }
-
   .btn-link {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
     font-family: var(--font-label);
-    font-stretch: 125%;
     font-size: var(--text-label);
     font-weight: 600;
     line-height: 1.2;
-    letter-spacing: var(--label-tracking);
-    text-transform: var(--label-case);
-    color: inherit;
+    color: var(--foreground);
     background-image: linear-gradient(currentColor, currentColor);
-    background-size: 100% 1px;
-    background-position: 100% 100%;
+    background-size: 0% 1px;
+    background-position: 0 100%;
     background-repeat: no-repeat;
-    padding-bottom: 0.35rem;
-    transition: background-size var(--dur-base) var(--ease-in-out);
+    padding-bottom: 0.3rem;
+    transition: background-size var(--dur-base) var(--ease-out);
   }
 
   .btn-link:hover {
-    background-size: 0% 1px;
-  }
-
-  [data-button="solid"] .btn-secondary {
-    background: var(--secondary);
-    border-color: var(--secondary);
-    color: var(--secondary-foreground);
-  }
-
-  [data-button="square"] .btn-primary,
-  [data-button="square"] .btn-secondary {
-    border-radius: 0;
-  }
-
-  [data-button="square"] .btn-primary::before,
-  [data-button="square"] .btn-secondary::before {
-    clip-path: inset(100% 0 0 0);
+    background-size: 100% 1px;
   }
 
   .kit-card {
-    background: transparent;
-    color: inherit;
-    border-radius: var(--radius-card);
-    box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 22%, transparent);
-  }
-
-  [data-card="filled"] .kit-card {
-    background: var(--card);
     color: var(--card-foreground);
-    box-shadow: none;
-  }
-
-  [data-card="deep"] .kit-card {
-    background: var(--deep);
-    color: var(--deep-foreground);
-    box-shadow: none;
-  }
-
-  .kit-pattern {
-    display: none;
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-  }
-
-  main:has(> .kit-pattern) {
-    position: relative;
-    isolation: isolate;
-  }
-
-  [data-pattern="plus"] .kit-pattern {
-    display: block;
-    background-color: color-mix(in srgb, var(--foreground) 20%, transparent);
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cpath d='M80 75v10M75 80h10' stroke='black' stroke-width='1'/%3E%3C/svg%3E");
-    mask-size: 10rem 10rem;
-    mask-repeat: repeat;
-    mask-position: center top;
-  }
-
-  [data-pattern="hairlines"] .kit-pattern {
-    display: block;
-    background-image: linear-gradient(to right, color-mix(in srgb, var(--foreground) 8%, transparent) 1px, transparent 1px);
-    background-size: calc(var(--container) / 4) 100%;
-    background-position: center top;
+    border-radius: var(--radius-card);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .btn-primary,
   .btn-secondary,
-  .btn-primary::before,
-  .btn-secondary::before,
-  .btn-link,
-  .kit-card {
+  .btn-link {
     transition: none;
   }
 }
