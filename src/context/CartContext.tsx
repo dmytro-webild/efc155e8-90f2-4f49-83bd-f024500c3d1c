@@ -35,6 +35,7 @@ interface CartContextType {
     phone: string;
     address: string;
     orderType: OrderType;
+    paymentMode?: string;
     notes?: string;
   }) => string;
 }
@@ -108,22 +109,29 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
     phone,
     address,
     orderType,
+    paymentMode = "UPI",
     notes,
   }: {
     name: string;
     phone: string;
     address: string;
     orderType: OrderType;
+    paymentMode?: string;
     notes?: string;
   }) => {
-    let text = `*New Order - S.M. Cafe & Restaurant*\n\n`;
-    text += `*Order Type:* ${orderType}\n`;
-    text += `*Customer Name:* ${name}\n`;
-    text += `*Phone:* ${phone}\n`;
+    const orderId = `SMO-${Math.floor(1000 + Math.random() * 9000)}`;
+
+    let text = `*NEW ONLINE ORDER & PAYMENT REQUEST*\n`;
+    text += `*S.M. Cafe & Restaurant*\n`;
+    text += `--------------------------------\n`;
+    text += `🔖 *Order Ref:* ${orderId}\n`;
+    text += `🛒 *Order Type:* ${orderType}\n`;
+    text += `👤 *Customer Name:* ${name}\n`;
+    text += `📞 *Phone Number:* ${phone}\n`;
     if (orderType === "Delivery") {
-      text += `*Delivery Address:* ${address}\n`;
+      text += `📍 *Delivery Address:* ${address}\n`;
     } else if (orderType === "Dine-in") {
-      text += `*Table / Note:* ${address || "Dine-in guest"}\n`;
+      text += `🪑 *Table / Spot:* ${address || "Dine-in guest"}\n`;
     }
 
     text += `\n*Items Ordered:*\n`;
@@ -131,11 +139,14 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
       text += `${index + 1}. ${item.nameEn} (${item.nameHi}) x${item.quantity} = ₹${item.price * item.quantity}\n`;
     });
 
-    text += `\n*Total Amount:* ₹${totalPrice}\n`;
+    text += `--------------------------------\n`;
+    text += `💳 *Total Amount Payable:* ₹${totalPrice}\n`;
+    text += `📲 *Payment Option Selected:* ${paymentMode}\n`;
     if (notes) {
-      text += `*Special Instructions:* ${notes}\n`;
+      text += `💬 *Special Instructions:* ${notes}\n`;
     }
-    text += `\nThank you for choosing S.M. Cafe & Restaurant!`;
+    text += `--------------------------------\n`;
+    text += `Hello Meraj Ahamed! I am ready to complete payment of ₹${totalPrice} for my order. Please send UPI payment details / QR code to process this order. Thank you!`;
 
     const encoded = encodeURIComponent(text);
     return `https://wa.me/917355642621?text=${encoded}`;
