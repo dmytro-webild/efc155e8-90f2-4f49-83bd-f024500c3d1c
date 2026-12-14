@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { X, Plus, Minus, Trash2, Send, ShoppingBag, Truck, ShoppingBag as BagIcon, Utensils } from "lucide-react";
+import { X, Plus, Minus, Trash2, Send, ShoppingBag, Truck, ShoppingBag as BagIcon, Utensils, CreditCard, ShieldCheck } from "lucide-react";
 import { useCart, type OrderType } from "@/context/CartContext";
 import { useLanguage } from "@/context/LanguageContext";
 import Media from "@/components/kit/Media";
@@ -22,6 +22,7 @@ export default function CartDrawerModal() {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [address, setAddress] = useState("");
+  const [paymentMode, setPaymentMode] = useState<"UPI (GPay / PhonePe / Paytm)" | "QR Code Scan" | "Cash / Card on Delivery">("UPI (GPay / PhonePe / Paytm)");
   const [notes, setNotes] = useState("");
   const [formError, setFormError] = useState("");
 
@@ -44,6 +45,7 @@ export default function CartDrawerModal() {
       phone,
       address,
       orderType,
+      paymentMode,
       notes,
     });
     window.open(url, "_blank");
@@ -208,7 +210,7 @@ export default function CartDrawerModal() {
               {/* Checkout Customer Form */}
               <form onSubmit={handleWhatsAppCheckout} className="space-y-3 pt-2">
                 <h4 className="text-xs font-bold text-[#3B2314] uppercase tracking-wider">
-                  {t("Customer Details", "ग्राहक विवरण")}
+                  {t("Customer & Payment Details", "ग्राहक एवं भुगतान विवरण")}
                 </h4>
 
                 {formError && (
@@ -264,6 +266,23 @@ export default function CartDrawerModal() {
                   </div>
                 )}
 
+                {/* Preferred Payment Method */}
+                <div>
+                  <label className="block text-[11px] font-bold text-[#3B2314] mb-1 flex items-center gap-1">
+                    <CreditCard className="w-3.5 h-3.5 text-[#E8751A]" />
+                    <span>{t("Payment Method for WhatsApp:", "व्हाट्सएप भुगतान का माध्यम:")}</span>
+                  </label>
+                  <select
+                    value={paymentMode}
+                    onChange={(e) => setPaymentMode(e.target.value as "UPI (GPay / PhonePe / Paytm)" | "QR Code Scan" | "Cash / Card on Delivery")}
+                    className="w-full text-xs px-3 py-2.5 rounded-xl bg-white border border-[#F5D6B3] text-[#3B2314] focus:outline-none focus:ring-2 focus:ring-[#E8751A]"
+                  >
+                    <option value="UPI (GPay / PhonePe / Paytm)">UPI (Google Pay / PhonePe / Paytm)</option>
+                    <option value="QR Code Scan">WhatsApp QR Code Scan</option>
+                    <option value="Cash / Card on Delivery">Cash / Card on Delivery</option>
+                  </select>
+                </div>
+
                 <div>
                   <input
                     type="text"
@@ -281,11 +300,11 @@ export default function CartDrawerModal() {
                     <span>₹{totalPrice}</span>
                   </div>
                   <div className="flex justify-between">
-                    <span>{t("Service Charge", "सर्विस शुल्क")}:</span>
+                    <span>{t("Delivery / Packing Fee", "डिलीवरी / पैकिंग शुल्क")}:</span>
                     <span className="text-green-600 font-bold">{t("FREE", "मुफ़्त")}</span>
                   </div>
                   <div className="flex justify-between font-bold text-sm text-[#3B2314] pt-1 border-t border-[#F5D6B3]">
-                    <span>{t("Total Amount", "कुल राशि")}:</span>
+                    <span>{t("Total Amount Payable", "कुल देय राशि")}:</span>
                     <span className="text-[#E8751A]">₹{totalPrice}</span>
                   </div>
                 </div>
@@ -295,8 +314,13 @@ export default function CartDrawerModal() {
                   className="w-full py-3 px-4 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition-all transform hover:-translate-y-0.5 cursor-pointer"
                 >
                   <Send className="w-4 h-4 fill-white" />
-                  <span>{t("Send Order on WhatsApp", "व्हाट्सएप पर ऑर्डर भेजें")}</span>
+                  <span>{t(`Proceed to Pay ₹${totalPrice} on WhatsApp`, `व्हाट्सएप पर ₹${totalPrice} का भुगतान करने जाएं`)}</span>
                 </button>
+
+                <p className="text-[10px] text-center text-[#6B4E3D] flex items-center justify-center gap-1">
+                  <ShieldCheck className="w-3.5 h-3.5 text-[#25D366]" />
+                  <span>{t("Directs to WhatsApp chat with Meraj Ahamed (7355642621)", "मेराज अहमद (7355642621) के साथ व्हाट्सएप चैट में ले जाता है")}</span>
+                </p>
               </form>
             </>
           )}
