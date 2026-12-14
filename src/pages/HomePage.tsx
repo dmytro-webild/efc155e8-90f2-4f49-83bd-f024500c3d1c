@@ -20,7 +20,7 @@ export default function HomePage() {
             "Takeaway",
             "Traditional"
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/close-up-appetizing-ramadan-meal_23-2151182545.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/close-up-appetizing-ramadan-meal_23-2151182545.jpg?_wi=1"
           imageAlt="ramadan meal spread"
           cta={{
             text: "Reserve Table",
@@ -49,13 +49,13 @@ export default function HomePage() {
             {
               title: "Takeaway Service",
               description: "Order fresh South Indian meals packed safely to enjoy at home.",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-potato-with-vegetables-onions_141793-4652.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-potato-with-vegetables-onions_141793-4652.jpg?_wi=1",
               imageAlt: "potato dish with vegetables"
             },
             {
               title: "Private Events",
               description: "Host gatherings with customized traditional South Indian group menus.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-appetizing-ramadan-meal_23-2151182545.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-appetizing-ramadan-meal_23-2151182545.jpg?_wi=2",
               imageAlt: "ramadan meal spread"
             },
             {
@@ -98,7 +98,7 @@ export default function HomePage() {
                   value: "1 Person"
                 }
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-potato-with-vegetables-onions_141793-4652.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-potato-with-vegetables-onions_141793-4652.jpg?_wi=2",
               imageAlt: "potato dish with vegetables",
               cta: {
                 text: "Book a Table",
