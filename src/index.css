@@ -10,15 +10,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #2f3a1e;
-  --primary-cta-text: #f3f2ea;
-  --secondary-cta: #c9d3a8;
-  --secondary-cta-text: #1f2619;
-  --background-accent: #c9d3a8;
+  --primary-cta: #5a6b38;
+  --primary-cta-text: #f5f1e8;
+  --secondary-cta: #a3b18a;
+  --secondary-cta-text: #1e2317;
+  --background-accent: #b5c298;
 
-  --background: #f3f2ea;
-  --foreground: #1f2619;
-  --card: #e9e7da;
+  --background: #f5f1e8;
+  --foreground: #24281f;
+  --card: #e9e3d5;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,16 +26,16 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #e9e7da;
-  --muted-foreground: #4a5341;
+  --muted: #e9e3d5;
+  --muted-foreground: #525b44;
   --accent: var(--background-accent);
-  --accent-foreground: #1f2619;
-  --deep: #2f3a1e;
-  --deep-foreground: #f3f2ea;
+  --accent-foreground: #1e2317;
+  --deep: #323c22;
+  --deep-foreground: #f5f1e8;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #ccc9b8;
-  --input: #c9c8bc;
+  --border: #cfc7b4;
+  --input: #c7bfab;
   --ring: var(--primary-cta);
 
   --font-heading: "Cormorant Garamond", "Bodoni 72", Didot, Georgia, serif;
