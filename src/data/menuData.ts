@@ -17,7 +17,7 @@ export const menuItems: MenuItem[] = [
     descHi: "गाढ़ी एस्प्रेसो, मखमली स्टीम्ड मिल्क फ़ोम और कोको डस्टिंग के साथ।",
     price: 119,
     isVeg: true,
-    imageSrc: "photo://hot cappuccino coffee cup with foam art",
+    imageSrc: "https://img.b2bpic.net/free-photo/black-cafe-food-old-background_1339-66.jpg",
     category: "beverages",
   },
   {
@@ -28,7 +28,7 @@ export const menuItems: MenuItem[] = [
     descHi: "चॉकलेट सिरप और वैनिला आइसक्रीम के साथ ठंडी कॉफ़ी ब्लेंड।",
     price: 139,
     isVeg: true,
-    imageSrc: "photo://glass of tall iced cold coffee with whipped cream",
+    imageSrc: "https://img.b2bpic.net/free-photo/front-view-desserts-jars-with-marshmallows-popcorn_23-2148603240.jpg",
     category: "beverages",
   },
   {
@@ -39,7 +39,7 @@ export const menuItems: MenuItem[] = [
     descHi: "इलायची, अदरक और सुगंधित मसालों से बनी कड़क देसी चाय।",
     price: 49,
     isVeg: true,
-    imageSrc: "photo://hot Indian masala chai tea in glass kulhad",
+    imageSrc: "https://img.b2bpic.net/free-photo/cup-tea-with-cinnamons-cookies-white-table_114579-30001.jpg",
     category: "beverages",
   },
   {
@@ -50,7 +50,7 @@ export const menuItems: MenuItem[] = [
     descHi: "ताजा पुदीना, नींबू और फिज़ी सोडा के साथ ताज़गी भरा ड्रिंक।",
     price: 99,
     isVeg: true,
-    imageSrc: "photo://fresh mint mojito mocktail glass with lime slice",
+    imageSrc: "https://img.b2bpic.net/free-photo/lemonade-glass-with-lemon-basil-cutting-board-side-view-wooden-grungy_176474-7382.jpg",
     category: "beverages",
   },
   {
@@ -61,7 +61,7 @@ export const menuItems: MenuItem[] = [
     descHi: "ड्राई फ्रूट्स से सजा हुआ गाढ़ा आम स्मूदी ड्रिंक।",
     price: 129,
     isVeg: true,
-    imageSrc: "photo://glass of creamy mango smoothie shake",
+    imageSrc: "https://img.b2bpic.net/free-photo/mango-smoothies_74190-5826.jpg",
     category: "beverages",
   },
   {
@@ -72,7 +72,7 @@ export const menuItems: MenuItem[] = [
     descHi: "हेज़लनट और चॉकलेट सिरप से भरपूर स्वादिष्ट मिल्कशेक।",
     price: 149,
     isVeg: true,
-    imageSrc: "photo://chocolate hazelnut milkshake glass topped with cream",
+    imageSrc: "https://img.b2bpic.net/free-photo/glass-cacao-drink-with-chocolate-syrup-whipped-cream_140725-6928.jpg",
     category: "beverages",
   },
   {
@@ -83,7 +83,7 @@ export const menuItems: MenuItem[] = [
     descHi: "सिल्की और गाढ़ा गरम चॉकलेट ड्रिंक मार्शमैलो के साथ।",
     price: 129,
     isVeg: true,
-    imageSrc: "photo://rich hot chocolate mug with marshmallows",
+    imageSrc: "https://img.b2bpic.net/free-photo/cup-coffee-with-marshmallows-book_114579-77415.jpg",
     category: "beverages",
   },
 
@@ -96,7 +96,7 @@ export const menuItems: MenuItem[] = [
     descHi: "पिघले हुए चीज़, ताज़ी सब्ज़ियों और स्पेशल सॉस के साथ क्रिस्पी बर्गर।",
     price: 149,
     isVeg: true,
-    imageSrc: "photo://gourmet crispy cheese burger with French fries",
+    imageSrc: "https://img.b2bpic.net/free-photo/salad-breakfast-tomato-snack-lunch_1172-268.jpg",
     category: "snacks",
   },
   {
@@ -107,7 +107,7 @@ export const menuItems: MenuItem[] = [
     descHi: "मसालेदार पनीर टिक्का, शिमला मिर्च, प्याज और मोज़ारेला चीज़ पिज्जा।",
     price: 249,
     isVeg: true,
-    imageSrc: "photo://fresh baked paneer tikka pizza slice pulling cheese",
+    imageSrc: "https://img.b2bpic.net/free-photo/close-up-delicious-pizza_23-2150702855.jpg",
     category: "snacks",
   },
   {
@@ -118,7 +118,7 @@ export const menuItems: MenuItem[] = [
     descHi: "तीखी लहसुन की चटनी के साथ परोसे जाने वाले स्वादिष्ट वेज मोमोज।",
     price: 99,
     isVeg: true,
-    imageSrc: "photo://steamed momos dumplings in bamboo steamer with red sauce",
+    imageSrc: "https://img.b2bpic.net/free-photo/arrangement-delicious-asian-food_23-2149035113.jpg",
     category: "snacks",
   },
   {
@@ -129,7 +129,7 @@ export const menuItems: MenuItem[] = [
     descHi: "जूसी चिकन की स्टफिंग वाले मोमोज तीखी लाल मिर्च चटनी के साथ।",
     price: 129,
     isVeg: false,
-    imageSrc: "photo://chicken momos in steamer plate with chutney",
+    imageSrc: "https://img.b2bpic.net/free-photo/front-view-raw-little-dumplings-little-dough-pieces-gray-surface-cuisine-dish-dough-cake-dinner-meal-cooking-meat_179666-17563.jpg",
     category: "snacks",
   },
   {
@@ -140,7 +140,7 @@ export const menuItems: MenuItem[] = [
     descHi: "सोने जैसी कुरकुरी आलू फ्राइज चटपटे सॉस के साथ।",
     price: 89,
     isVeg: true,
-    imageSrc: "photo://golden french fries bowl with ketchup dip",
+    imageSrc: "https://img.b2bpic.net/free-photo/top-view-french-fries-with-seasonings-wooden-table_140725-104024.jpg",
     category: "snacks",
   },
   {
@@ -151,7 +151,7 @@ export const menuItems: MenuItem[] = [
     descHi: "मोज़ारेला चीज़ और हर्ब्स से टोस्ट किया हुआ गार्लिक ब्रेड।",
     price: 119,
     isVeg: true,
-    imageSrc: "photo://cheesy garlic bread slices with oregano",
+    imageSrc: "https://img.b2bpic.net/free-photo/homemade-tasty-bread-with-garlic-cheese-herbs-kitchen-table_1150-47119.jpg",
     category: "snacks",
   },
   {
@@ -162,7 +162,7 @@ export const menuItems: MenuItem[] = [
     descHi: "मसालेदार पनीर और सब्ज़ियों से भरा चटपटा रोल।",
     price: 109,
     isVeg: true,
-    imageSrc: "photo://paneer kathi roll wrapped in butter paper",
+    imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-meat-sandwich-made-meat-grilled-spit-sliced-with-seasonings-notepad-blue-desk-burger-meat-meal-lunch-sandwich_140725-64496.jpg",
     category: "snacks",
   },
 
@@ -175,7 +175,7 @@ export const menuItems: MenuItem[] = [
     descHi: "मखमली टमाटर और बटर की ग्रेवी में पके हुए नरम पनीर क्यूब्स।",
     price: 229,
     isVeg: true,
-    imageSrc: "photo://paneer butter masala gravy bowl garnished with cream",
+    imageSrc: "https://img.b2bpic.net/free-photo/vertical-shot-traditional-indian-paneer-butter-masala-cheese-cottage-curry-black-surface_181624-32001.jpg",
     category: "main",
   },
   {
@@ -186,7 +186,7 @@ export const menuItems: MenuItem[] = [
     descHi: "रात भर धीमी आँच पर पकी हुई मक्खन और क्रीम वाली स्वादिष्‍ट काली दाल।",
     price: 189,
     isVeg: true,
-    imageSrc: "photo://dal makhani in copper handi with butter swirl",
+    imageSrc: "https://img.b2bpic.net/free-photo/carrot-lentil-soup_501050-967.jpg",
     category: "main",
   },
   {
@@ -197,7 +197,7 @@ export const menuItems: MenuItem[] = [
     descHi: "मखमली बटर और टमाटर ग्रेवी में तैयार किया गया टेंडर चिकन।",
     price: 289,
     isVeg: false,
-    imageSrc: "photo://butter chicken curry in bowl garnished with coriander",
+    imageSrc: "https://img.b2bpic.net/free-photo/view-delicious-food-from-around-world_23-2151596621.jpg",
     category: "main",
   },
   {
