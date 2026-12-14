@@ -48,8 +48,8 @@ export default function AboutSection() {
               <div className="card p-2 rounded-3xl overflow-hidden shadow-lg h-64 sm:h-72">
                 <div className="relative w-full h-full rounded-2xl overflow-hidden">
                   <Media
-                    src="photo://cozy cafe interior cozy lighting wooden tables and warm seating"
-                    alt="S.M. Cafe Interior Ambiance"
+                    src="https://img.b2bpic.net/free-photo/restaurant-interior_1127-3394.jpg"
+                    alt="Restaurant interior"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -60,8 +60,8 @@ export default function AboutSection() {
               <div className="card p-2 rounded-3xl overflow-hidden shadow-lg h-64 sm:h-72 mt-6">
                 <div className="relative w-full h-full rounded-2xl overflow-hidden">
                   <Media
-                    src="photo://barista pouring latte art cappuccino coffee in ceramic cup"
-                    alt="Handcrafted Coffee Barista"
+                    src="https://img.b2bpic.net/free-photo/close-up-cute-asian-barista-girl-making-cappuccino-doing-latte-art-cup-with-steamed-milk_1258-203384.jpg"
+                    alt="Close up of cute asian barista girl making cappuccino doing latte art in cup with steamed milk"
                     className="w-full h-full object-cover"
                   />
                 </div>
