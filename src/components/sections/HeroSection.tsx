@@ -70,8 +70,8 @@ export default function HeroSection() {
       >
         <div className="relative">
           <Media
-            src="photo://barista cup of cappuccino with beautiful latte art heart"
-            alt="Cappuccino"
+            src="https://img.b2bpic.net/free-photo/cup-hot-cappuccino-with-shortbread-cookies_140725-2283.jpg"
+            alt="Cup of hot cappuccino with shortbread cookies"
             className="w-full aspect-3/4 object-cover rounded-xl"
           />
           <div className="absolute bottom-2 inset-x-2 card rounded-xl p-2 text-center bg-background/90 backdrop-blur-md">
@@ -88,8 +88,8 @@ export default function HeroSection() {
       >
         <div className="relative">
           <Media
-            src="photo://fresh veg momos in bamboo steamer with red chili sauce"
-            alt="Steamed Momos"
+            src="https://img.b2bpic.net/free-photo/steamed-shrimp-wontons-dim-sum-with-raw-materials_1150-23655.jpg"
+            alt="Steamed Shrimp Wontons Dim Sum with Raw Materials."
             className="w-full aspect-square object-cover rounded-xl"
           />
           <div className="absolute bottom-2 inset-x-2 card rounded-xl p-2 text-center bg-background/90 backdrop-blur-md">
@@ -175,8 +175,8 @@ export default function HeroSection() {
               <div className="relative p-3 card rounded-3xl overflow-hidden shadow-2xl">
                 <div className="relative rounded-2xl overflow-hidden h-[360px] sm:h-[440px]">
                   <Media
-                    src="photo://delicious gourmet burger cold coffee and fries spread cafe table"
-                    alt="S.M. Cafe Food Spread"
+                    src="https://img.b2bpic.net/free-photo/side-view-burger-with-beef-patty-grilled-red-onion-tomato-lettuce-burger-buns-french-fries-orange-drink-table_141793-3607.jpg"
+                    alt="Side view burger with beef patty grilled red onion tomato lettuce in burger buns french fries and orange drink on the ta"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#3B2314]/90 via-transparent to-transparent flex flex-col justify-end p-6 text-white">
