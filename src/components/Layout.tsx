@@ -4,6 +4,7 @@ import { CartProvider } from "@/context/CartContext";
 import HeaderNavbar from "@/components/HeaderNavbar";
 import CartDrawerModal from "@/components/CartDrawerModal";
 import FloatingActions from "@/components/FloatingActions";
+import AIChatbot from "@/components/AIChatbot";
 import FooterSection from "@/components/FooterSection";
 
 export default function Layout() {
@@ -17,6 +18,7 @@ export default function Layout() {
           </main>
           <CartDrawerModal />
           <FloatingActions />
+          <AIChatbot />
           <FooterSection />
         </div>
       </CartProvider>
