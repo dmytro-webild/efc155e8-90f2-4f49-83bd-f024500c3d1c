@@ -8,15 +8,15 @@
 }
 
 :root {
-  --primary-cta: #E8751A;
+  --primary-cta: #5E7343;
   --primary-cta-text: #ffffff;
-  --secondary-cta: #3B2314;
-  --secondary-cta-text: #FFF8EF;
-  --background-accent: #FED7AA;
+  --secondary-cta: #2B3324;
+  --secondary-cta-text: #F7F4EB;
+  --background-accent: #D4DFC5;
 
-  --background: #FFF8EF;
-  --foreground: #3B2314;
-  --card: #FFF3E0;
+  --background: #F7F4EB;
+  --foreground: #2B3324;
+  --card: #EFEADF;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -24,16 +24,16 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: color-mix(in srgb, #3B2314 8%, #FFF8EF);
-  --muted-foreground: #6B4E3D;
+  --muted: color-mix(in srgb, #2B3324 8%, #F7F4EB);
+  --muted-foreground: #5B684E;
   --accent: var(--background-accent);
-  --accent-foreground: #3B2314;
-  --deep: #2B170B;
-  --deep-foreground: #FFF8EF;
+  --accent-foreground: #2B3324;
+  --deep: #1E2419;
+  --deep-foreground: #F7F4EB;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #F5D6B3;
-  --input: #EAD0B3;
+  --border: #D8CFBC;
+  --input: #D2C8B3;
   --ring: var(--primary-cta);
   --radius: 1.75rem;
 
@@ -118,7 +118,7 @@
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: rgba(232, 117, 26, 0.4) transparent;
+  scrollbar-color: rgba(94, 115, 67, 0.4) transparent;
 }
 
 html {
@@ -151,21 +151,21 @@ h6 {
 .kit-card {
   backdrop-filter: blur(12px);
   background: linear-gradient(135deg, color-mix(in srgb, var(--color-card) 92%, transparent), color-mix(in srgb, var(--color-card) 75%, transparent));
-  box-shadow: 0 4px 20px -2px rgba(59, 35, 20, 0.05), 0 1px 3px 0 rgba(59, 35, 20, 0.03);
+  box-shadow: 0 4px 20px -2px rgba(43, 51, 36, 0.06), 0 1px 3px 0 rgba(43, 51, 36, 0.04);
   border: 1px solid var(--border);
 }
 
 .btn-primary {
   background: var(--color-primary);
   color: var(--primary-foreground);
-  box-shadow: color-mix(in srgb, var(--color-background) 20%, transparent) 0px 3px 1px 0px inset, rgba(232, 117, 26, 0.25) 0px 6px 16px -2px;
+  box-shadow: color-mix(in srgb, var(--color-background) 20%, transparent) 0px 3px 1px 0px inset, rgba(94, 115, 67, 0.25) 0px 6px 16px -2px;
 }
 
 .btn-secondary {
   backdrop-filter: blur(8px);
   background: var(--color-secondary);
   color: var(--secondary-foreground);
-  box-shadow: 0 4px 14px 0 rgba(59, 35, 20, 0.15);
+  box-shadow: 0 4px 14px 0 rgba(43, 51, 36, 0.15);
   border: 1px solid var(--color-secondary);
 }
 
