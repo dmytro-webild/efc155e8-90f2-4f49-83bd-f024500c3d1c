@@ -11,7 +11,7 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroArchPoster" data-webild-section-id="HeroArchPoster-1" data-section="hero" className="contents" data-scene>
         <HeroArchPoster
-          title="The Verandah"
+          title="S.M. cafe & Restaurant"
           script="Koramangala"
           labelLeft="Authentic Taste"
           labelRight="South Indian"
@@ -106,7 +106,7 @@ export default function HomePage() {
               }
             },
             {
-              name: "Verandah Feast",
+              name: "S.M. Special Feast",
               price: "₹650",
               period: "per person",
               description: "Elaborate multi-course spread featuring signature regional curries, dosas, rasam, and filter coffee.",
@@ -197,7 +197,7 @@ export default function HomePage() {
             },
             {
               title: "IS THE RESTAURANT LGBTQ+ FRIENDLY?",
-              description: "Yes, The Verandah is proud to be an inclusive and welcoming dining destination for everyone in Koramangala."
+              description: "Yes, S.M. cafe & Restaurant is proud to be an inclusive and welcoming dining destination for everyone in Koramangala."
             },
             {
               title: "WHAT ARE YOUR DAILY OPERATING HOURS?",
