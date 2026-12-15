@@ -17,7 +17,7 @@ export const menuItems: MenuItem[] = [
     descHi: "ब्रास डबरा टम्बलर में परोसी जाने वाली कड़क और खुशबूदार पारंपरिक फ़िल्टर कॉफ़ी।",
     price: 40,
     isVeg: true,
-    imageSrc: "photo://south indian filter coffee in brass dabarah tumbler",
+    imageSrc: "https://img.b2bpic.net/free-photo/coffee-preparation-concept-still-life_23-2150354585.jpg",
     category: "beverages",
   },
   {
@@ -61,7 +61,7 @@ export const menuItems: MenuItem[] = [
     descHi: "केसर और पिस्ता के टुकड़ों से सजा ताज़गी भरा ठंडा बादाम दूध।",
     price: 60,
     isVeg: true,
-    imageSrc: "photo://chilled badam milk garnished with almond saffron",
+    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-view-almonds-falling-into-cup-milk_181624-57731.jpg",
     category: "beverages",
   },
   {
@@ -96,7 +96,7 @@ export const menuItems: MenuItem[] = [
     descHi: "मसालेदार आलू स्टफिंग वाला सुनहरा डोसा, नारियल चटनी और सांभर के साथ।",
     price: 90,
     isVeg: true,
-    imageSrc: "photo://crispy south indian masala dosa with coconut chutney and sambar",
+    imageSrc: "https://img.b2bpic.net/free-photo/delicious-indian-dosa-arrangement_23-2149086025.jpg",
     category: "snacks",
   },
   {
@@ -107,7 +107,7 @@ export const menuItems: MenuItem[] = [
     descHi: "शुद्ध देसी घी में भुना हुआ कुरकुरा डोसा आलू मसाले और 3 स्वादिष्‍ट चटनियों के साथ।",
     price: 120,
     isVeg: true,
-    imageSrc: "photo://ghee roast masala dosa served with sambar and chutney",
+    imageSrc: "https://img.b2bpic.net/free-photo/delicious-indian-dosa-arrangement_23-2149086026.jpg",
     category: "snacks",
   },
   {
@@ -118,7 +118,7 @@ export const menuItems: MenuItem[] = [
     descHi: "गरमा-गरम सांभर और ताज़ा नारियल की चटनी के साथ नरम व स्पंजी इडली।",
     price: 50,
     isVeg: true,
-    imageSrc: "photo://steamed idli sambar with coconut chutney on banana leaf",
+    imageSrc: "https://img.b2bpic.net/free-photo/black-cafe-food-old-background_1339-66.jpg",
     category: "snacks",
   },
   {
@@ -129,7 +129,7 @@ export const menuItems: MenuItem[] = [
     descHi: "काली मिर्च और करी पत्ते से सजा कुरकुरा मेदु वड़ा सांभर और चटनी के साथ।",
     price: 60,
     isVeg: true,
-    imageSrc: "photo://crispy medu vada with sambar and coconut chutney",
+    imageSrc: "https://img.b2bpic.net/free-photo/cheese-potato-chips-yogurt-wooden-plate-marble-surface_114579-41166.jpg",
     category: "snacks",
   },
   {
@@ -140,7 +140,7 @@ export const menuItems: MenuItem[] = [
     descHi: "ग्रेटेड पनीर और मोज़ारेला चीज़ से भरा क्रिस्पी डोसा।",
     price: 130,
     isVeg: true,
-    imageSrc: "photo://paneer cheese dosa cut into rolls with chutneys",
+    imageSrc: "https://img.b2bpic.net/free-photo/caucasian-cabbage-wraps-with-stuffings-black-platter-with-yogurt-marinated-vegetables_114579-31634.jpg",
     category: "snacks",
   },
   {
@@ -151,7 +151,7 @@ export const menuItems: MenuItem[] = [
     descHi: "प्याज, टमाटर और हरी मिर्च की टॉपिंग वाला गाढ़ा और स्वादिष्‍ट उत्तापम।",
     price: 85,
     isVeg: true,
-    imageSrc: "photo://onion tomato uttapam with sambar and coconut chutney",
+    imageSrc: "https://img.b2bpic.net/free-photo/mixed-qutabs-with-sour-yogurt-sumakh_140725-3472.jpg",
     category: "snacks",
   },
   {
@@ -197,7 +197,7 @@ export const menuItems: MenuItem[] = [
     descHi: "सांभर, रसम, पोरियल, दही, चावल, पापड़ और मिठाई से सजी पारंपरिक साउथ इंडियन थाली।",
     price: 160,
     isVeg: true,
-    imageSrc: "photo://south indian thali meal on banana leaf with rice sambar rasam",
+    imageSrc: "https://img.b2bpic.net/free-photo/gourmet-bowl-with-healthy-rice-meat-vegetables-generated-by-ai_188544-14076.jpg",
     category: "main",
   },
   {
@@ -219,7 +219,7 @@ export const menuItems: MenuItem[] = [
     descHi: "दक्षिण भारतीय चेट्टिनाड मसालों से भरपूर कड़क व स्वादिष्‍ट चिकन बिरयानी।",
     price: 190,
     isVeg: false,
-    imageSrc: "photo://chettinad chicken biryani bowl with egg and raita",
+    imageSrc: "https://img.b2bpic.net/free-photo/spices-lime-near-rice-dishes_23-2147894716.jpg",
     category: "main",
   },
   {
@@ -252,7 +252,7 @@ export const menuItems: MenuItem[] = [
     descHi: "गरमा-गरम सांभर राइस और ठंडे तड़का कर्ड राइस का अनोखा मेल।",
     price: 120,
     isVeg: true,
-    imageSrc: "photo://south indian sambar rice and curd rice combo bowl",
+    imageSrc: "https://img.b2bpic.net/free-photo/bowl-with-spice-powder-near-rice-dishes_23-2147894738.jpg",
     category: "main",
   },
   {
@@ -276,7 +276,7 @@ export const menuItems: MenuItem[] = [
     descHi: "मुँह में पिघलने वाला शुद्ध घी का मैसूर पाक या केसर युक्त रबा केसरी।",
     price: 45,
     isVeg: true,
-    imageSrc: "photo://traditional south indian ghee mysurpa sweet",
+    imageSrc: "https://img.b2bpic.net/free-photo/delicious-homemade-small-fruit-cakes-raisin-cakes-top-view_114579-8159.jpg",
     category: "desserts",
   },
   {
@@ -287,7 +287,7 @@ export const menuItems: MenuItem[] = [
     descHi: "ताज़े नारियल दूध और मलाई से बनी ठंडी व सुगंधित इलानीर पायसम।",
     price: 65,
     isVeg: true,
-    imageSrc: "photo://tender coconut payasam kheer bowl garnished with cashews",
+    imageSrc: "https://img.b2bpic.net/free-photo/mug-with-delicious-esquites_23-2149890932.jpg",
     category: "desserts",
   },
   {
@@ -320,7 +320,7 @@ export const menuItems: MenuItem[] = [
     descHi: "नारियल मलाई के टुकड़ों से समृद्ध ताज़ी व नेचुरल आइसक्रीम।",
     price: 70,
     isVeg: true,
-    imageSrc: "photo://tender coconut ice cream scoop in coconut shell bowl",
+    imageSrc: "https://img.b2bpic.net/free-photo/black-cafe-food-old-background_1339-66.jpg",
     category: "desserts",
   },
   {
