@@ -28,7 +28,7 @@ export const menuItems: MenuItem[] = [
     descHi: "गाढ़ी एस्प्रेसो, मखमली स्टीम्ड मिल्क फ़ोम और कोको डस्टिंग के साथ।",
     price: 80,
     isVeg: true,
-    imageSrc: "https://img.b2bpic.net/free-photo/black-cafe-food-old-background_1339-66.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-friends-having-cocktails_23-2150244952.jpg",
     category: "beverages",
   },
   {
@@ -39,7 +39,7 @@ export const menuItems: MenuItem[] = [
     descHi: "चॉकलेट सिरप और वैनिला आइसक्रीम के साथ ठंडी कॉफ़ी ब्लेंड।",
     price: 95,
     isVeg: true,
-    imageSrc: "https://img.b2bpic.net/free-photo/front-view-desserts-jars-with-marshmallows-popcorn_23-2148603240.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/top-view-greens-seasonings-with-sliced-onions-fresh-vegetables-dark-desk-salad-food-meal-vegetable-snack_140725-40289.jpg",
     category: "beverages",
   },
   {
@@ -50,7 +50,7 @@ export const menuItems: MenuItem[] = [
     descHi: "इलायची, अदरक और ताज़ा दूध से बनी कड़क देसी चाय।",
     price: 30,
     isVeg: true,
-    imageSrc: "https://img.b2bpic.net/free-photo/cup-tea-with-cinnamons-cookies-white-table_114579-30001.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/cafe-coffee-shop-interior-simple-concept_53876-41437.jpg",
     category: "beverages",
   },
   {
@@ -72,7 +72,7 @@ export const menuItems: MenuItem[] = [
     descHi: "अल्फांसो आम के गूदे और दही से बनी गाढ़ी और स्वादिष्‍ट लस्सी।",
     price: 70,
     isVeg: true,
-    imageSrc: "https://img.b2bpic.net/free-photo/mango-smoothies_74190-5826.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/iced-passion-fruit-glass_1203-7178.jpg",
     category: "beverages",
   },
   {
@@ -83,7 +83,7 @@ export const menuItems: MenuItem[] = [
     descHi: "चॉकलेट सिरप और ड्राई फ्रूट्स से भरपूर स्वादिष्ट मिल्कशेक।",
     price: 110,
     isVeg: true,
-    imageSrc: "https://img.b2bpic.net/free-photo/glass-cacao-drink-with-chocolate-syrup-whipped-cream_140725-6928.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/young-smiling-blonde-russian-girl-holds-points-coffee-cup-isolated-orange-background-with-copy-space_141793-65471.jpg",
     category: "beverages",
   },
 
@@ -118,7 +118,7 @@ export const menuItems: MenuItem[] = [
     descHi: "गरमा-गरम सांभर और ताज़ा नारियल की चटनी के साथ नरम व स्पंजी इडली।",
     price: 50,
     isVeg: true,
-    imageSrc: "https://img.b2bpic.net/free-photo/black-cafe-food-old-background_1339-66.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-friends-having-cocktails_23-2150244952.jpg",
     category: "snacks",
   },
   {
@@ -162,7 +162,7 @@ export const menuItems: MenuItem[] = [
     descHi: "पिघले हुए चीज़, ताज़ी सब्ज़ियों और स्पेशल सॉस के साथ क्रिस्पी बर्गर।",
     price: 110,
     isVeg: true,
-    imageSrc: "https://img.b2bpic.net/free-photo/salad-breakfast-tomato-snack-lunch_1172-268.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/delicious-food-table_23-2150857786.jpg",
     category: "snacks",
   },
   {
