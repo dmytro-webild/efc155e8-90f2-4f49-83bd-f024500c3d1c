@@ -70,8 +70,8 @@ export default function HeroSection() {
       >
         <div className="relative">
           <Media
-            src="https://img.b2bpic.net/free-photo/cup-hot-cappuccino-with-shortbread-cookies_140725-2283.jpg"
-            alt="Cup of hot cappuccino with shortbread cookies"
+            src="https://img.b2bpic.net/free-photo/pre-prepared-food-showcasing-ready-eat-delicious-meals-go_23-2151246087.jpg"
+            alt="Pre prepared food showcasing ready-to-eat delicious meals on the go"
             className="w-full aspect-3/4 object-cover rounded-xl"
           />
           <div className="absolute bottom-2 inset-x-2 card rounded-xl p-2 text-center bg-background/90 backdrop-blur-md">
@@ -88,8 +88,8 @@ export default function HeroSection() {
       >
         <div className="relative">
           <Media
-            src="https://img.b2bpic.net/free-photo/steamed-shrimp-wontons-dim-sum-with-raw-materials_1150-23655.jpg"
-            alt="Steamed Shrimp Wontons Dim Sum with Raw Materials."
+            src="https://img.b2bpic.net/free-photo/panoramic-view-nice-summer-terrace-tropic-environment_1127-3401.jpg"
+            alt="panoramic view of nice summer terrace in tropic environment"
             className="w-full aspect-square object-cover rounded-xl"
           />
           <div className="absolute bottom-2 inset-x-2 card rounded-xl p-2 text-center bg-background/90 backdrop-blur-md">
@@ -175,8 +175,8 @@ export default function HeroSection() {
               <div className="relative p-3 card rounded-3xl overflow-hidden shadow-2xl">
                 <div className="relative rounded-2xl overflow-hidden h-[360px] sm:h-[440px]">
                   <Media
-                    src="https://img.b2bpic.net/free-photo/side-view-burger-with-beef-patty-grilled-red-onion-tomato-lettuce-burger-buns-french-fries-orange-drink-table_141793-3607.jpg"
-                    alt="Side view burger with beef patty grilled red onion tomato lettuce in burger buns french fries and orange drink on the ta"
+                    src="https://img.b2bpic.net/free-photo/people-enjoying-mexican-barbecue_23-2151000316.jpg"
+                    alt="People enjoying mexican barbecue"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#3B2314]/90 via-transparent to-transparent flex flex-col justify-end p-6 text-white">
