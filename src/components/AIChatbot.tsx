@@ -167,9 +167,9 @@ function createBotResponse(query: string): ChatMessage {
       id: getUniqueId(),
       sender: "bot",
       textEn:
-        "🥗 We serve 100% fresh Veg dishes (Paneer Butter Masala, Veg Momos, Pizza, Cappuccino, Desserts) as well as delicious Non-Veg options (Butter Chicken, Chicken Momos, Chicken Tikka Masala).",
+        "🥗 We serve 100% fresh Veg dishes (Filter Coffee, Masala Dosa, Idli Sambar, Paneer Butter Masala, Desserts) as well as delicious Non-Veg options (Chettinad Chicken Biryani, Butter Chicken, Chicken Momos).",
       textHi:
-        "🥗 हम 100% ताज़ा शाकाहारी व्यंजन (पनीर बटर मसाला, वेज मोमोज, पिज्जा, कैपुचीनो, डेज़र्ट) के साथ-साथ स्वादिष्ट मांसाहारी विकल्प (बटर चिकन, चिकन मोमोज, चिकन टिक्का मसाला) भी परोसते हैं।",
+        "🥗 हम 100% ताज़ा शाकाहारी व्यंजन (फ़िल्टर कॉफ़ी, मसाला डोसा, इडली सांभर, पनीर बटर मसाला, डेज़र्ट) के साथ-साथ स्वादिष्ट मांसाहारी विकल्प (चेट्टिनाड चिकन बिरयानी, बटर चिकन) भी परोसते हैं।",
       timestamp: timeStr,
       actionButtons: [
         { labelEn: "🍽️ View Menu", labelHi: "🍽️ मेनू देखें", onClickType: "menu" },
