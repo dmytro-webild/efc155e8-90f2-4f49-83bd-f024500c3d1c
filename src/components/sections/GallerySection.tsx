@@ -22,7 +22,7 @@ export default function GallerySection() {
       category: "drinks",
       titleEn: "Fresh Latte Art Cappuccino",
       titleHi: "कैपुचीनो कॉफ़ी",
-      imageSrc: "https://img.b2bpic.net/free-photo/hot-latte-coffee-cup_1203-7174.jpg",
+      imageSrc: "https://img.b2bpic.net/free-photo/family-having-indian-food_53876-40943.jpg",
     },
     {
       id: 3,
@@ -36,7 +36,7 @@ export default function GallerySection() {
       category: "food",
       titleEn: "Hot Steamed Momos & Red Chutney",
       titleHi: "स्टीम्ड मोमोज",
-      imageSrc: "https://img.b2bpic.net/free-photo/high-angle-japanese-dumplings-arrangement_23-2148809866.jpg",
+      imageSrc: "https://img.b2bpic.net/free-photo/restaurant-hall-with-bright-color-sitting-furniturs-panoramic-windows_114579-1521.jpg",
     },
     {
       id: 5,
@@ -50,7 +50,7 @@ export default function GallerySection() {
       category: "drinks",
       titleEn: "Iced Cold Coffee & Whip",
       titleHi: "कोल्ड कॉफ़ी",
-      imageSrc: "https://img.b2bpic.net/free-photo/coffee-drink-topped-with-whipped-cream_140725-2726.jpg",
+      imageSrc: "https://img.b2bpic.net/free-photo/woman-working-as-professional-chef_23-2151864198.jpg",
     },
     {
       id: 7,
@@ -64,7 +64,7 @@ export default function GallerySection() {
       category: "food",
       titleEn: "Sizzling Brownie & Ice Cream",
       titleHi: "सिज़लिंग ब्राउनी",
-      imageSrc: "https://img.b2bpic.net/free-photo/cake-with-mint-plate-with-cutlery_23-2148489115.jpg",
+      imageSrc: "https://img.b2bpic.net/free-photo/photorealistic-timber-house-interior-with-wooden-decor-furnishings_23-2151263620.jpg",
     },
   ];
 

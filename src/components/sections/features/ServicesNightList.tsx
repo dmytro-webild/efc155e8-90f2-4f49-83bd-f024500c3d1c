@@ -47,8 +47,8 @@ const Ring = ({ text, href }: { text: string; href: string }) => (
 
 const ServicesNightList = ({
   items = DEFAULT_ITEMS,
-  imageSrc = "https://images.pexels.com/photos/28054874/pexels-photo-28054874.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  imageAlt = "Villa pool at dusk",
+  imageSrc = "https://img.b2bpic.net/free-photo/flat-lay-delicious-indonesian-bakso-composition_23-2148933357.jpg",
+  imageAlt = "Flat lay delicious indonesian bakso composition",
   cta,
   ariaLabel,
 }: ServicesNightListProps) => {

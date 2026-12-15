@@ -113,7 +113,7 @@ export default function MenuSection() {
               <Search className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400" />
               <input
                 type="text"
-                placeholder={t("Search cappuccino, burger, momos...", "सर्च करें कॉफ़ी, बर्गर, मोमोज...")}
+                placeholder={t("Search filter coffee, dosa, idli, burger...", "सर्च करें फ़िल्टर कॉफ़ी, डोसा, इडली, बर्गर...")}
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="w-full pl-10 pr-4 py-2.5 rounded-full bg-white text-xs text-[#3B2314] border border-[#F5D6B3] focus:outline-none focus:ring-2 focus:ring-[#E8751A]"

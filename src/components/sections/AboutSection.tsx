@@ -48,8 +48,8 @@ export default function AboutSection() {
               <div className="card p-2 rounded-3xl overflow-hidden shadow-lg h-64 sm:h-72">
                 <div className="relative w-full h-full rounded-2xl overflow-hidden">
                   <Media
-                    src="https://img.b2bpic.net/free-photo/restaurant-interior_1127-3394.jpg"
-                    alt="Restaurant interior"
+                    src="https://img.b2bpic.net/free-photo/rustic-patio-with-deck-furniture-vegetation_23-2150698354.jpg"
+                    alt="Rustic patio with deck furniture and vegetation"
                     className="w-full h-full object-cover"
                   />
                 </div>
