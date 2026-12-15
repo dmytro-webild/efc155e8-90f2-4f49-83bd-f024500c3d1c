@@ -206,7 +206,7 @@ export default function MenuSection() {
                       </div>
 
                       {/* Reference Style Price Chip Overlay */}
-                      <div className="absolute bottom-2 right-2 card rounded-full px-3 py-1 text-center bg-[#3B2314] text-[#FFF8EF] font-bold text-xs shadow-md">
+                      <div className="absolute bottom-2 right-2 rounded-full px-3 py-1 text-center bg-white text-black font-bold text-xs shadow-md border border-gray-200">
                         ₹{item.price}
                       </div>
                     </div>

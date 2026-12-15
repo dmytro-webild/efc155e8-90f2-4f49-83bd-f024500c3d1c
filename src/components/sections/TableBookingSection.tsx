@@ -673,7 +673,7 @@ export default function TableBookingSection() {
 
                     <div className="flex items-center justify-between text-sm font-bold text-[#3B2314] pt-2 border-t border-[#F5D6B3]">
                       <span>{t("Total Advance Amount to Pay", "भुगतान की जाने वाली कुल अग्रिम राशि")}:</span>
-                      <span className="text-[#E8751A] text-base">₹{totalDeposit}</span>
+                      <span className="text-black text-base">₹{totalDeposit}</span>
                     </div>
                   </div>
 
