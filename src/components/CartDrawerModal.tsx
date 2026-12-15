@@ -173,7 +173,7 @@ export default function CartDrawerModal() {
                           {lang === "hi" ? item.nameHi : item.nameEn}
                         </h4>
                       </div>
-                      <p className="text-xs font-bold text-[#E8751A] mt-0.5">
+                      <p className="text-xs font-bold text-black mt-0.5">
                         ₹{item.price} x {item.quantity} = ₹{item.price * item.quantity}
                       </p>
                     </div>
@@ -305,7 +305,7 @@ export default function CartDrawerModal() {
                   </div>
                   <div className="flex justify-between font-bold text-sm text-[#3B2314] pt-1 border-t border-[#F5D6B3]">
                     <span>{t("Total Amount Payable", "कुल देय राशि")}:</span>
-                    <span className="text-[#E8751A]">₹{totalPrice}</span>
+                    <span className="text-black">₹{totalPrice}</span>
                   </div>
                 </div>
 
